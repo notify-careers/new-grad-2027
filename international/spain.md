@@ -1,6 +1,6 @@
 # New Grad 2027 Jobs in Spain
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new entry-level jobs every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new entry-level jobs by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 13 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -59,4 +59,4 @@
 |---|---|---|---|---|
 | **Glaxosmithkline Plc** | Engineering Multidiscipline Graduate Programme, Spain, 2027 | Castile and León | [Apply](https://gsk.wd5.myworkdayjobs.com/gskcareers/job/gsk-aranda-de-duero-burgos/engineering-multidiscipline-graduate-programme--spain--2027-_448589) | Sep 28 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new entry-level jobs every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new entry-level jobs by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

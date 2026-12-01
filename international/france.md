@@ -1,6 +1,6 @@
 # New Grad 2027 Jobs in France
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new entry-level jobs every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new entry-level jobs by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 19 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -65,4 +65,4 @@
 | **Renault** | Poste Graduate RH Manufacturing | Ile-de-France +1 | [Apply](https://alliancewd.wd3.myworkdayjobs.com/renault-group-careers/job/boulogne-billancourt/poste-graduate-rh-manufacturing_jobreq_50286349) | Nov 4 |
 | **Procter & Gamble** | New Graduates 2027: Human Resources Manager | Sainte-Savine +1 | [Apply](https://pg.wd5.myworkdayjobs.com/1000/job/istanbul-general-office/new-graduates-2027--human-resources-manager_r000160914) | Nov 1 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new entry-level jobs every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new entry-level jobs by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

@@ -1,6 +1,6 @@
 # New Grad 2027 Sales & Marketing Jobs (US)
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new entry-level jobs every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new entry-level jobs by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 35 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -44,4 +44,4 @@
 | **Sanofi** | Manager Commercial Graduate Program Vaccines | Morristown, NJ +1 | [Apply](https://sanofi.wd3.myworkdayjobs.com/sanoficareers/job/cambridge-ma/manager-commercial-graduate-program-vaccines_r2867887-1) | Sep 4 |
 | **LPL Financial Holdings** | New Grad Summer 2027 - Financial Service Professional (Fort Mill) | Fort Mill, SC +1 | [Apply](https://lplfinancial.wd1.myworkdayjobs.com/university/job/fort-millcharlotte/new-grad-summer-2027---financial-service-professional--fort-mill-_r-052598) | Jul 30 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new entry-level jobs every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new entry-level jobs by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

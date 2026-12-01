@@ -1,6 +1,6 @@
 # New Grad 2027 Operations & Customer Success Jobs (US)
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new entry-level jobs every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new entry-level jobs by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 57 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -66,4 +66,4 @@
 | **Barclays** | Banking Associate Graduate Program 2027 New York City – Real Estate, Gaming and Lodging | New York, NY | [Apply](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/new-york-745-7th-avenue/banking-associate-graduate-program-2027-new-york-city_jr-0000123461-1) | Sep 2 |
 | **Barclays** | Banking Analyst (Coverage M&A) Graduate Program 2027 New York City | New York, NY | [Apply](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/new-york-745-7th-avenue/banking-analyst--coverage-m-a--graduate-program-2027-new-york-city_jr-0000123420-1) | Aug 31 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new entry-level jobs every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new entry-level jobs by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

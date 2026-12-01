@@ -1,6 +1,6 @@
 # New Grad 2027 Finance & Accounting Jobs (US)
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new entry-level jobs every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new entry-level jobs by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 13 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -22,4 +22,4 @@
 | **Hewlett Packard Enterprise** | L&D Design & Development Graduate | San Jose, CA | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/san-jose-california-united-states-of-america/l-d-design---development-graduate_1213483) | Sep 12 |
 | **Barclays** | 2027 Finance Analyst Graduate Program New York | New York, NY | [Apply](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/new-york-745-7th-avenue/xmlname-2027-finance-analyst-graduate-program-new-york_jr-0000131451) | Sep 4 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new entry-level jobs every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new entry-level jobs by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

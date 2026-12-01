@@ -1,6 +1,6 @@
 # New Grad 2027 Cybersecurity & IT Jobs (US)
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new entry-level jobs every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new entry-level jobs by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 24 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -33,4 +33,4 @@
 | **Johns Hopkins Applied Physics Laboratory** | 2027 Graduate – System Realization and Resilience Engineer | Laurel, MD | [Apply](https://studentcareers-jhuapl.icims.com/jobs/59591/job) | Sep 2 |
 | **Johns Hopkins Applied Physics Laboratory** | 2027 Graduate - Cybersecurity Engineer - Constrained Cyber Solutions | Laurel, MD | [Apply](https://studentcareers-jhuapl.icims.com/jobs/59212/job) | Aug 25 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new entry-level jobs every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new entry-level jobs by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

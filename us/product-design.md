@@ -1,6 +1,6 @@
 # New Grad 2027 Product Management & UX Design Jobs (US)
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new entry-level jobs every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new entry-level jobs by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 25 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -34,4 +34,4 @@
 | **Sanofi** | Manager Commercial Graduate Program General Medicines | Morristown, NJ +1 | [Apply](https://sanofi.wd3.myworkdayjobs.com/sanoficareers/job/cambridge-ma/manager-commercial-graduate-program-general-medicines_r2867892-1) | Sep 4 |
 | **TikTok** | Product Manager Graduate (TikTok LIVE - Platform Trust And Ecosystem) - 2027 Start | San Jose, CA | [Apply](https://lifeattiktok.com/search/7680761598014015797) | Sep 1 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new entry-level jobs every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new entry-level jobs by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

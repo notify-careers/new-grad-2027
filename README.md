@@ -1,6 +1,6 @@
 # New Grad 2027 Jobs
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new entry-level jobs every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new entry-level jobs by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 New grad and entry-level 2027 jobs in software, data, business, finance and engineering. US and international, updated weekly.
 
@@ -124,4 +124,4 @@ New grad and entry-level 2027 jobs in software, data, business, finance and engi
 - Found a broken link or a role that has closed? Open an issue.
 - Browse every open role with filters at [notify.careers](https://notify.careers/?utm_source=github&utm_medium=list).
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new entry-level jobs every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new entry-level jobs by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

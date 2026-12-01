@@ -1,6 +1,6 @@
 # New Grad 2027 Jobs in Japan
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new entry-level jobs every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new entry-level jobs by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 9 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -35,4 +35,4 @@
 | **Hitachi** | Logistic Engineer(2027 new graduate hiring) | Hitachi +1 | [Apply](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Hitachi-Ibaraki-Japan/Logistic-Engineer-2027-new-graduate-hiring-_R0151492) | Nov 18 |
 | **Barclays** | Investment Banking Graduate Programme 2028 Tokyo | Minato | [Apply](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/tokyo-roppongi-hills-mori-tower/investment-banking-graduate-programme-2028-tokyo_jr-0000131133) | Sep 3 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new entry-level jobs every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new entry-level jobs by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

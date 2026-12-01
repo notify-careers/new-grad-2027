@@ -1,6 +1,6 @@
 # New Grad 2027 Jobs in Singapore
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new entry-level jobs every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new entry-level jobs by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 31 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -87,4 +87,4 @@
 | **Hewlett Packard Enterprise** | R&D Graduate (Power Electronics) | Singapore | [Apply](https://hpe.wd5.myworkdayjobs.com/ACJobSite/job/Singapore-Central-Singapore-Singapore/R-D-Graduate--Power-Electronics-_1213609) | Nov 29 🆕 |
 | **Applied Materials** | Customer Engineer - New College Graduate | Singapore | [Apply](https://amat.wd1.myworkdayjobs.com/External/job/SingaporeSGP/Customer-Engineer---New-College-Graduate_R2634697) | Nov 25 🆕 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new entry-level jobs every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new entry-level jobs by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

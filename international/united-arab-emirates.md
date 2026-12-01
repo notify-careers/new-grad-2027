@@ -1,6 +1,6 @@
 # New Grad 2027 Jobs in United Arab Emirates
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new entry-level jobs every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new entry-level jobs by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 15 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -56,4 +56,4 @@
 | **Fugro** | Graduate Engineer- UAE National | Dubai | [Apply](https://fugro.wd3.myworkdayjobs.com/careers/job/dubai-united-arab-emirates/graduate-engineer--uae-national_r0032443) | Nov 3 |
 | **WSP** | Graduate Engineer - Mechanical (Dry Utilities) \_Emirati National | Abu Dhabi Emirate +3 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/90110) | Oct 28 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new entry-level jobs every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new entry-level jobs by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

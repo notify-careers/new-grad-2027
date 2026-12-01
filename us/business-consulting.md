@@ -1,6 +1,6 @@
 # New Grad 2027 Business, Strategy & Consulting Jobs (US)
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new entry-level jobs every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new entry-level jobs by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 41 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -50,4 +50,4 @@
 | **Anglian Water Services Ltd** | Project Management Graduate | Huntingdon, PA +4 | [Apply](https://awg.wd3.myworkdayjobs.com/aw/job/huntingdon/project-management-graduate_r39595-1) | Sep 14 |
 | **LSEG** | Business Management and Sales Graduate Programme | New York, NY | [Apply](https://lseg.wd3.myworkdayjobs.com/graduate_careers/job/usa-new-york-28-liberty-street/business-management-and-sales-graduate-programme_r0123419-2) | Sep 13 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new entry-level jobs every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new entry-level jobs by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

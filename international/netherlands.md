@@ -1,6 +1,6 @@
 # New Grad 2027 Jobs in Netherlands
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new entry-level jobs every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new entry-level jobs by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 9 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -40,4 +40,4 @@
 |---|---|---|---|---|
 | **ASML** | Sourcing and supply chain graduate acceleration program | North Brabant +1 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/veldhoven-netherlands/sourcing-and-supply-chain-graduate-acceleration-program_j-00353257) | Sep 21 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new entry-level jobs every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new entry-level jobs by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

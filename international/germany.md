@@ -1,6 +1,6 @@
 # New Grad 2027 Jobs in Germany
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new entry-level jobs every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new entry-level jobs by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 16 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -57,4 +57,4 @@
 | **Applied Materials** | Customer Engineer - Graduate Program (m/f/d) | Saxony +1 | [Apply](https://amat.wd1.myworkdayjobs.com/external/job/dresdendeu/customer-engineer----graduate-program--m-f-d-_r2633769) | Nov 16 |
 | **Barclays** | Banking Graduate Programme 2027 Frankfurt | Frankfurt am Main +1 | [Apply](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/frankfurt-taunus-turm/banking-graduate-programme-2027-frankfurt_jr-0000124547) | Sep 1 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new entry-level jobs every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new entry-level jobs by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

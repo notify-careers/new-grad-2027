@@ -1,6 +1,6 @@
 # New Grad 2027 Jobs in Poland
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new entry-level jobs every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new entry-level jobs by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 20 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -56,4 +56,4 @@
 | **Amazon** | Graduate Area Manager - Swiebodzin | Lubusz Voivodeship +1 | [Apply](https://www.amazon.jobs/en/jobs/10561565) | Oct 1 |
 | **Amazon** | Graduate Area Manager - Bielany Wroclawskie | Kobierzyce +1 | [Apply](https://www.amazon.jobs/en/jobs/10561566) | Oct 1 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new entry-level jobs every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new entry-level jobs by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

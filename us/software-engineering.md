@@ -1,6 +1,6 @@
 # New Grad 2027 Software Engineering Jobs (US)
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new entry-level jobs every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new entry-level jobs by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 126 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -135,4 +135,4 @@
 | **Cylake** | Software Engineer (2027 University Grad) | Sunnyvale, CA | [Apply](https://jobs.ashbyhq.com/cylake-inc/1d1ac42e-299c-42af-bd7c-b8c5fb07f735) | Jun 22 |
 | **True Anomaly** | Software Engineer I, Full Stack (New Grad) | Denver, CO +1 | [Apply](https://job-boards.greenhouse.io/trueanomalyinc/jobs/5092069007) | Mar 31 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new entry-level jobs every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new entry-level jobs by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

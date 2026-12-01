@@ -1,6 +1,6 @@
 # New Grad 2027 Jobs: other countries
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new entry-level jobs every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new entry-level jobs by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 65 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -116,4 +116,4 @@
 | **Glaxosmithkline Plc** | Engineering Multidiscipline Graduate Programme, Italy, 2027 | Russia | [Apply](https://gsk.wd5.myworkdayjobs.com/gskcareers/job/italy---rosia/engineering-multidiscipline-graduate-programme--italy--2027_448606) | Sep 28 |
 | **Jabil** | Graduate Trainee Program Molding Technician | Osijek, Croatia | [Apply](https://jabil.wd5.myworkdayjobs.com/jabil_careers/job/osijek/apprentice-molding-technician_j2463919) | Sep 20 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new entry-level jobs every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new entry-level jobs by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

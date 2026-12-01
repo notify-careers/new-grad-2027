@@ -1,6 +1,6 @@
 # New Grad 2027 Mechanical & Aerospace Engineering Jobs (US)
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new entry-level jobs every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new entry-level jobs by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 88 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -97,4 +97,4 @@
 | **Honeywell** | Mechanical Engineering - Recent Grad/Full Time | United States | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155571) | Sep 8 |
 | **IMEG Corp.** | Mechanical Engineering New Grad \| Farmington Hills, MI | Sumpter Township, MI | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/imeg_careers/job/detroit-metro-mi/mechanical-engineering-new-grad---farmington-hills--mi_r-16675-1) | Sep 1 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new entry-level jobs every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new entry-level jobs by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

@@ -1,6 +1,6 @@
 # New Grad 2027 Jobs in Malaysia
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new entry-level jobs every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new entry-level jobs by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 37 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -78,4 +78,4 @@
 | **Texas Instruments** | Test Engineer (Fresh Graduate/ 1 year experience) - Degree Electronics & Electrical Only (KL) | Kuala Lumpur | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25018226) | Nov 30 🆕 |
 | **Motorola Solutions** | Electrical Engineer (Fresh Graduate) | Penang | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Penang-Malaysia/Electrical-Engineer--Fresh-Graduate-_R71176) | Nov 26 🆕 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new entry-level jobs every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new entry-level jobs by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

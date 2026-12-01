@@ -1,6 +1,6 @@
 # New Grad 2027 Jobs in Saudi Arabia
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new entry-level jobs every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new entry-level jobs by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 7 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -28,4 +28,4 @@
 |---|---|---|---|---|
 | **Philips** | General Service Support - Graduate | Riyadh Region +1 | [Apply](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/riyadh/general-service-support---graduate_589479) | Oct 12 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new entry-level jobs every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new entry-level jobs by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

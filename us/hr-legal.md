@@ -1,6 +1,6 @@
 # New Grad 2027 HR & Legal Jobs (US)
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new entry-level jobs every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new entry-level jobs by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 10 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -19,4 +19,4 @@
 | **TikTok** | (General Hire) HR Operations Lifecycle Graduate (Global HR Operation) - 2027 Start | San Jose, CA | [Apply](https://lifeattiktok.com/search/7681787860257163573) | Sep 4 |
 | **TikTok** | (General Hire) Talent Acquisition Partner Graduate (Corporate Functions) - 2027 Start | San Jose, CA | [Apply](https://lifeattiktok.com/search/7681783480062576949) | Sep 4 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new entry-level jobs every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new entry-level jobs by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

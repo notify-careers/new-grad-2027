@@ -1,6 +1,6 @@
 # New Grad 2027 AI, ML & Data Science Jobs (US)
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new entry-level jobs every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new entry-level jobs by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 66 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -75,4 +75,4 @@
 | **Johns Hopkins Applied Physics Laboratory** | 2027 Graduate - Sensor Systems/Data Analytics | Laurel, MD | [Apply](https://studentcareers-jhuapl.icims.com/jobs/59770/job) | Aug 31 |
 | **Preference Model** | Member of Technical Staff - Machine Learning Capabilities, New Graduates | San Francisco, CA | [Apply](https://jobs.ashbyhq.com/Preference-Model/44642065-e592-44ba-810d-a019703463b6) | Jul 28 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new entry-level jobs every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new entry-level jobs by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

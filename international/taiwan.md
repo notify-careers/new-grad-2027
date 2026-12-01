@@ -1,6 +1,6 @@
 # New Grad 2027 Jobs in Taiwan
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new entry-level jobs every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new entry-level jobs by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 8 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -39,4 +39,4 @@
 |---|---|---|---|---|
 | **NXP Semiconductors** | \<New Graduate Hiring\> Manufacturing Test Engineer (System & Hardware) | Kaohsiung | [Apply](https://nxp.myworkdayjobs.com/careers/job/Kaohsiung/XMLNAME--New-Graduate-Hiring--Manufacturing-Test-Engineer_R-10065722) | Sep 29 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new entry-level jobs every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new entry-level jobs by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
